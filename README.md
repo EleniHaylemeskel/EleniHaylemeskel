@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Eleni Haylemeskel!
 
-Welcome to my GitHub! I'm an enthusiastic **Electrical & Computer Engineer** who loves building cool things with code. My favorite tools to tinker with? **JavaScript** and **Python**—they help me turn ideas into real-world solutions.
+Welcome to my GitHub! I'm an enthusiastic **Electrical & Computer Engineer** who loves building cool things with code. My favorite tools to tinker with? **JavaScript** and **Python** they help me turn ideas into real-world solutions.
 
 ## 🔧 Skills & Interests
 - **JavaScript**: Crafting interactive apps and dynamic websites.
